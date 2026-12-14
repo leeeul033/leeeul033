@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,55:2563EB,100:38BDF8&amp;height=220&amp;section=header&amp;text=Jenny%20%7C%20An%20Jemin&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=Web%20%26%20Cloud%20Development&amp;descSize=17&amp;descAlignY=57" alt="Jenny | An Jemin — Web & Cloud Development" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,55:2563EB,100:38BDF8&amp;height=220&amp;section=header&amp;text=Jenny%20%7C%20An%20Jemin&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=Web%20and%20Cloud%20Development&amp;descSize=17&amp;descAlignY=57" alt="Jenny | An Jemin — Web and Cloud Development" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=3B82F6&center=true&vCenter=true&width=540&lines=Build+with+React+%26+Next.js;From+API+to+Cloud+Infrastructure;Always+learning%2C+always+building)](https://github.com/leeeul033)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=3B82F6&center=true&vCenter=true&width=540&lines=Build+with+React+and+Next.js;From+API+to+Cloud+Infrastructure;Always+learning%2C+always+building)](https://github.com/leeeul033)
 
 **안제민 · 가천대학교 인공지능학과 · UMC 11th**
 
