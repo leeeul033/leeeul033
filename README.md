@@ -4,9 +4,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=3B82F6&center=true&vCenter=true&width=540&lines=Build+with+React+and+Next.js;From+API+to+Cloud+Infrastructure;Always+learning%2C+always+building)](https://github.com/leeeul033)
 
-**안제민 · 가천대학교 인공지능학과 · UMC 11th**
-
-사용자에게 필요한 기능을 구현하고, 안정적으로 배포하고 운영하는 개발을 공부합니다.
 
 <a href="https://www.notion.so/43696507bca4811bb672cc45df84e833"><img src="https://img.shields.io/badge/NOTION-PORTFOLIO-0F172A?style=for-the-badge&amp;logo=notion&amp;logoColor=white" alt="Notion Portfolio"/></a>
 <a href="https://github.com/leeeul033?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-REPOSITORIES-2563EB?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Repositories"/></a>
